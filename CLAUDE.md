@@ -11,6 +11,11 @@ commands. Key constraint: `main` is protected by a Lefthook hook, so the version
 a branch and go through a PR before tagging and `pnpm publish`. Don't try to bump/commit/tag
 directly on `main`.
 
+Every PR that changes what ships (anything in `files` of `package.json`, docs included) carries a
+changeset: `pnpm changeset add --patch|--minor|--major @arnaud-zg/configs -m "<what changed>"`.
+Releases are chosen by changesets, not commits: no changeset, nothing to release. A PR that ships
+nothing uses `pnpm changeset add --empty`.
+
 ## Plugins and skills
 
 Claude Code plugins and Agent Skills live in
