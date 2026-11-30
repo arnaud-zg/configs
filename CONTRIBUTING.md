@@ -20,15 +20,15 @@ pnpm install
 ```sh
 git checkout -b my-change
 # ...edit...
-pnpm changeset          # unless the change needs no release
 git commit -m "feat(eslint): add a new rule"
 git push -u origin my-change
 gh pr create --fill
 ```
 
-`pnpm changeset` writes a file into `.changeset/` recording how much your change bumps the package.
-Commit it with your work; the release flow consumes it later. If the change needs no release at all,
-`pnpm changeset add --empty` says so explicitly.
+There is no changeset to write: releases use shiplane's `commitsVersioning()`. PRs are squash
+merged, so the PR title is the commit that picks the release and has to make sense as a changelog
+line. When the PR has something to release, start it with `feat` (minor) or `fix` (patch), with `!`
+before the colon for a breaking change; otherwise use `chore`, `docs`, `ci` and the like.
 
 Commit messages follow Conventional Commits: `type(scope): description`, types are `feat`, `fix`,
 `test`, `refactor`, `chore`, `docs`, `perf` (append `!` before the colon for a breaking change).

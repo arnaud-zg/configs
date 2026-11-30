@@ -56,14 +56,15 @@ whatever extends it, but with this package's target TypeScript version, it only 
 so a project extending them and relying on the inherited `include` will hit "No inputs were found."
 Always declare your own `include`/`exclude`.
 
-## Why releases are manual, no CI
+## Why releases go through shiplane
 
-There's only one package here, no multiple packages whose versions need consolidating, no
-cross-package changelog to generate. At that scale, a CI release pipeline is machinery with nothing
-proportionate to run it for. A hand-maintained `CHANGELOG.md` and the native `pnpm version` /
-`pnpm publish` commands are enough, and every release already goes through a reviewed PR regardless
-(see below), so CI wouldn't add a review step that doesn't already exist. Revisit this if the repo
-ever grows into multiple packages that need coordinated releases.
+The release used to be three hand-written scripts: open the release PR, then publish, tag and create
+the GitHub release. They worked, but they were a copy of what
+[shiplane](https://www.npmjs.com/package/shiplane) already does for the other `arnaud-zg`
+repositories, and they published from a laptop with an npm login. shiplane keeps the same steps and
+the same `v<version>` tags, publishes from `ship.yml` through npm trusted publishing with
+provenance, and a fix to the release flow reaches this repository with a version bump instead of a
+script edit.
 
 ## Why the Claude Code plugins moved out
 

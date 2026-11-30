@@ -58,11 +58,10 @@ Not shipped to consumers: `devDependencies` never propagate.
 
 Release scripts — see [How-to](./how-to.md#release-a-new-version):
 
-| Script                 | Runs                                                                                                                                                                                  |
-| ---------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `pnpm changeset`       | `changeset` — records how much a change bumps the package                                                                                                                             |
-| `pnpm release:version` | `scripts/release-version.mjs`: on a new `release/` branch, `changeset version`, `scripts/sync-versions.mjs` and `pnpm install --lockfile-only`, then commits, pushes and opens the PR |
-| `pnpm release`         | `scripts/release.mjs`: for every version without a GitHub release, `pnpm build` and `changeset publish --no-git-tag`, then the tag, its push, and the GitHub release                  |
+| Script          | Runs                                                                                 |
+| --------------- | ------------------------------------------------------------------------------------ |
+| `pnpm release`  | `shiplane` — the next release step: release PR, then tag, GitHub release and publish |
+| `pnpm shiplane` | `shiplane` — any other shiplane command, such as `status`, `doctor` or `--dry-run`   |
 
 ## Package layout
 
@@ -77,12 +76,12 @@ commitlint/   index.mjs
 internal/     the peer-check engine (see Explanation), not a public export
 dist/         base.js, base.d.ts (built from tsdown/base.ts at publish time, gitignored otherwise)
 
-.changeset/       one Markdown file per unreleased change; the release flow consumes these
-scripts/          release helpers, run by pnpm release:version and pnpm release
+.changeset/        config.json only: shiplane writes the changesets from the commits at release time
+shiplane.config.ts how shiplane releases the package (shiplane.unit.yml names it a published-package)
 ```
 
-The last two are outside `files`, so none of them ship in the npm tarball. The Claude Code plugins
-live in [arnaud-zg/skills](https://github.com/arnaud-zg/skills).
+These are outside `files`, so none of them ship in the npm tarball. The Claude Code plugins live in
+[arnaud-zg/skills](https://github.com/arnaud-zg/skills).
 
 `package.json`'s `files` ships the eight public directories above plus `internal/` and `LICENSE`.
 `dist/` doesn't exist in the repo itself; it's produced by the `prepack` script right before
