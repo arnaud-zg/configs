@@ -11,10 +11,10 @@ commands. Key constraint: `main` is protected by a Lefthook hook, so the version
 a branch and go through a PR before tagging and `pnpm publish`. Don't try to bump/commit/tag
 directly on `main`.
 
-Every PR that changes what ships (anything in `files` of `package.json`, docs included) carries a
-changeset: `pnpm changeset add --patch|--minor|--major @arnaud-zg/configs -m "<what changed>"`.
-Releases are chosen by changesets, not commits: no changeset, nothing to release. A PR that ships
-nothing uses `pnpm changeset add --empty`.
+We use `commitsVersioning()` (see `shiplane.config.ts`): releases come from the commits on `main`,
+never from a hand-written changeset. PRs are squash merged, so the PR title is the commit shiplane
+reads, and it has to make sense as a changelog line. When the PR has something to release, title it
+`feat` (minor) or `fix` (patch), with `!` for breaking; otherwise use `chore`, `docs`, `ci`, etc.
 
 ## Plugins and skills
 

@@ -163,31 +163,28 @@ pnpm typecheck && pnpm lint && pnpm lint:md && pnpm format:check && pnpm test
 
 ## Release a new version
 
-[shiplane](https://www.npmjs.com/package/shiplane) releases the package. Changesets records each
-change, and you never edit a version, a changelog or a tag by hand.
+[shiplane](https://www.npmjs.com/package/shiplane) releases the package from the commits on `main`.
+You never write a changeset, nor edit a version, a changelog or a tag by hand.
 
 ```sh
-pnpm changeset   # 1. in the PR that makes the change
-pnpm release     # 2. opens the release PR; once merged, run it again to tag and publish
+pnpm release     # opens the release PR; once merged, run it again to tag and publish
 ```
 
-### 1. Describe the change
+### 1. Title the PR
 
-Any pull request that should show up in a release carries a changeset:
+PRs are squash merged, so each PR title becomes one commit on `main`, read as a Conventional Commit,
+so it has to make sense as a changelog line. When the PR has something to release, start it with
+`feat` or `fix`; otherwise use `chore`, `docs`, `ci` and the like:
 
-```sh
-pnpm changeset
-```
+| PR title                       | Bump                              |
+| ------------------------------ | --------------------------------- |
+| `feat(eslint): add a rule`     | minor                             |
+| `fix(tsconfig): widen include` | patch                             |
+| `feat!: drop Node 20`          | major (minor while below `1.0.0`) |
 
-It asks how much to bump the package, then writes a Markdown file into `.changeset/`. Commit that
-file with your work. To skip the prompts:
-
-```sh
-pnpm changeset add --minor @arnaud-zg/configs -m "Add the react-native tsconfig variant"
-```
-
-For a change that needs no release at all, `pnpm changeset add --empty` records that decision
-explicitly.
+Each `feat` or `fix` title becomes one line in `CHANGELOG.md`. Any commit since the last version
+releases the package, so with only `chore` or `docs` commits pending, `pnpm release` still offers a
+patch: skip it until a `feat` or `fix` lands.
 
 ### 2. Release
 
@@ -199,7 +196,7 @@ pnpm release
 
 | State                     | What it does                                                                     |
 | ------------------------- | -------------------------------------------------------------------------------- |
-| Changesets pending        | Opens the release PR: bumps `package.json`, writes `CHANGELOG.md`                |
+| Commits since the version | Opens the release PR: bumps `package.json`, writes `CHANGELOG.md`                |
 | Release PR open           | Waits for you to squash merge it; `main` is protected, so versions land via a PR |
 | Merged, not yet published | Tags `v<version>`, creates the GitHub release, dispatches `ship.yml`             |
 
@@ -212,7 +209,9 @@ checks the config, the sign-ins and the `ship.yml` pin. `pnpm shiplane --dry-run
 command and runs none. It needs `gh auth login`.
 
 The config is `shiplane.config.ts` at the root, with `shiplane.unit.yml` naming the root package a
-`published-package`. `tag: "single"` keeps the existing `v<version>` tags.
+`published-package`. `commitsVersioning()` turns the commits into changesets for the release PR,
+which is why `.changeset/config.json` and `@changesets/cli` stay. `tag: "single"` keeps the existing
+`v<version>` tags.
 
 ## Use these configs across a repository
 

@@ -64,7 +64,6 @@
   ],
   "scripts": {
     "build": "tsdown --config-loader unrun",
-    "changeset": "changeset",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "lint": "eslint .",

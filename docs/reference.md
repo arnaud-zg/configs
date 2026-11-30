@@ -58,11 +58,10 @@ Not shipped to consumers: `devDependencies` never propagate.
 
 Release scripts — see [How-to](./how-to.md#release-a-new-version):
 
-| Script           | Runs                                                                                 |
-| ---------------- | ------------------------------------------------------------------------------------ |
-| `pnpm changeset` | `changeset` — records how much a change bumps the package                            |
-| `pnpm release`   | `shiplane` — the next release step: release PR, then tag, GitHub release and publish |
-| `pnpm shiplane`  | `shiplane` — any other shiplane command, such as `status`, `doctor` or `--dry-run`   |
+| Script          | Runs                                                                                 |
+| --------------- | ------------------------------------------------------------------------------------ |
+| `pnpm release`  | `shiplane` — the next release step: release PR, then tag, GitHub release and publish |
+| `pnpm shiplane` | `shiplane` — any other shiplane command, such as `status`, `doctor` or `--dry-run`   |
 
 ## Package layout
 
@@ -77,7 +76,7 @@ commitlint/   index.mjs
 internal/     the peer-check engine (see Explanation), not a public export
 dist/         base.js, base.d.ts (built from tsdown/base.ts at publish time, gitignored otherwise)
 
-.changeset/        one Markdown file per unreleased change; the release flow consumes these
+.changeset/        config.json only: shiplane writes the changesets from the commits at release time
 shiplane.config.ts how shiplane releases the package (shiplane.unit.yml names it a published-package)
 ```
 

@@ -1,5 +1,5 @@
 // How this repository releases the package: `pnpm release` opens the release PR, then publishes.
-import { changesetsVersioning, presets } from "@shiplane/changesets";
+import { commitsVersioning, presets } from "@shiplane/changesets";
 import { gitSourceControl } from "@shiplane/git";
 import { gitHubActionsCiPipeline, gitHubCodeHost } from "@shiplane/github";
 import { npmPackageRegistry } from "@shiplane/npm";
@@ -10,7 +10,7 @@ export default defineRelease({
     sourceControl: gitSourceControl(),
     codeHost: gitHubCodeHost(),
     ciPipeline: gitHubActionsCiPipeline(),
-    versioning: changesetsVersioning({ thanks: presets.none }),
+    versioning: commitsVersioning({ thanks: presets.none }),
   }),
   // The package is the repository root, tagged `v<version>` as before.
   units: ["."],
