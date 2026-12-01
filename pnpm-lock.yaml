@@ -27,17 +27,17 @@ importers:
         specifier: ^4.3.1
         version: 4.7.1(prettier@3.9.6)
       '@shiplane/changesets':
-        specifier: 0.6.0-nightly.20
-        version: 0.6.0-nightly.20(shiplane@0.6.0-nightly.20)
+        specifier: 0.6.0-nightly.21
+        version: 0.6.0-nightly.21(shiplane@0.6.0-nightly.21)
       '@shiplane/git':
-        specifier: 0.6.0-nightly.20
-        version: 0.6.0-nightly.20(shiplane@0.6.0-nightly.20)
+        specifier: 0.6.0-nightly.21
+        version: 0.6.0-nightly.21(shiplane@0.6.0-nightly.21)
       '@shiplane/github':
-        specifier: 0.6.0-nightly.20
-        version: 0.6.0-nightly.20(shiplane@0.6.0-nightly.20)
+        specifier: 0.6.0-nightly.21
+        version: 0.6.0-nightly.21(shiplane@0.6.0-nightly.21)
       '@shiplane/npm':
-        specifier: 0.6.0-nightly.20
-        version: 0.6.0-nightly.20(shiplane@0.6.0-nightly.20)
+        specifier: 0.6.0-nightly.21
+        version: 0.6.0-nightly.21(shiplane@0.6.0-nightly.21)
       '@types/eslint-plugin-jsx-a11y':
         specifier: ^6.10.1
         version: 6.10.1(jiti@2.7.0)
@@ -81,8 +81,8 @@ importers:
         specifier: ^7.0.1
         version: 7.0.1
       shiplane:
-        specifier: 0.6.0-nightly.20
-        version: 0.6.0-nightly.20
+        specifier: 0.6.0-nightly.21
+        version: 0.6.0-nightly.21
       tsdown:
         specifier: ^0.21.10
         version: 0.21.10(typescript@6.0.3)
@@ -896,25 +896,25 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@shiplane/changesets@0.6.0-nightly.20':
-    resolution: {integrity: sha512-Y1d+c63mtilAItbkA3w/FaZfHJnZ5TC6N4i6qwT6ljVCZH1ZqQaDW/mvojJ+qZ+vZWbzTN23kKJtipAuhUi4xA==}
+  '@shiplane/changesets@0.6.0-nightly.21':
+    resolution: {integrity: sha512-noiNlwDmdR2t/1na5qj7Ce0kkoV/wd+EEzSVC9zjBjoxgQwWex59uO2+4ANO/L17rmM1qAbRwzKXEZ45E5JlTQ==}
     peerDependencies:
-      shiplane: 0.6.0-nightly.20
+      shiplane: 0.6.0-nightly.21
 
-  '@shiplane/git@0.6.0-nightly.20':
-    resolution: {integrity: sha512-4UmBqrW8APBwQYgUjbYyEeLlXjZFo3edtfWM5GfhlJhVkD4fHYKagC12fb9OK/VqhkbEwJb616swLtO4pslqLw==}
+  '@shiplane/git@0.6.0-nightly.21':
+    resolution: {integrity: sha512-kIEuvR9m+bsmQVC9CTzgpK4EmkFkKTTR6JeM+vPizYoaHrNzHK+Ph9LdVREiFkWYMICCWvgXhE2zatmgFZYkBA==}
     peerDependencies:
-      shiplane: 0.6.0-nightly.20
+      shiplane: 0.6.0-nightly.21
 
-  '@shiplane/github@0.6.0-nightly.20':
-    resolution: {integrity: sha512-oc4seb4lntVTtCMIXm/2cuFMlRe43OixND+r2yPkJxuRLjrYoX6XRkpUP9hVPS1e/g8jzI5gUqgXORBrqW6suA==}
+  '@shiplane/github@0.6.0-nightly.21':
+    resolution: {integrity: sha512-zxYkezoNeCz1t1ugzAbaqU/65RSXhrsKdPnVuDpTBa+g80FWmkaZrE3WUlBaTpSVHC0ME82sVQQvYYIQcvlhNA==}
     peerDependencies:
-      shiplane: 0.6.0-nightly.20
+      shiplane: 0.6.0-nightly.21
 
-  '@shiplane/npm@0.6.0-nightly.20':
-    resolution: {integrity: sha512-OIGTGaqUfQHchOlmEqnrmmH9glzppHycGFclyg+Jvpk+zfYOszxz9K8YBP8ayhgTSnFlRr6yt9CvSCzJPYVv8w==}
+  '@shiplane/npm@0.6.0-nightly.21':
+    resolution: {integrity: sha512-NujeGbASF1GRJr6BwI8kk0Icoxh640QgzHElJrwtFUsW18Yfd/zCvCsv8kOIy2sPCPEdHAZXdGH5govN1CAVbA==}
     peerDependencies:
-      shiplane: 0.6.0-nightly.20
+      shiplane: 0.6.0-nightly.21
 
   '@simple-libs/child-process-utils@2.0.0':
     resolution: {integrity: sha512-dvNoRKLijXnD0XoJAz94pbNuB5GQgDr55UhpSPhffDkTT0Cmcqh9jSCOtwfT2d4H6MI9E7c4SgtMuJXZ6F3c6A==}
@@ -2707,8 +2707,8 @@ packages:
     resolution: {integrity: sha512-w1aiOKwKuRgtwAReIIj89puqg+I7GvX4IbLrvmhXbzQsj1+Zwi4VO3+fa6ZF91TWSjIxoEkKnMeHcLEODK5ZXA==}
     engines: {node: '>= 0.4'}
 
-  shiplane@0.6.0-nightly.20:
-    resolution: {integrity: sha512-D/RmM3AI7MNYed3W09XzbEp1B8AHba/YOxKvr2y71t+kadfNlDjro7zkYNU8qFSjI8UY629tNOf9YLD6rNL3dQ==}
+  shiplane@0.6.0-nightly.21:
+    resolution: {integrity: sha512-giTKfk5rIOPUiQ5sHtOK7WIXqM9svnRnZjhHM1cCNjS5fvNOZ5h0F4VlZoEBwezJHcuZfcHBzpF8GsjVWcHIvg==}
     hasBin: true
 
   side-channel-list@1.0.1:
@@ -3189,11 +3189,6 @@ packages:
     resolution: {integrity: sha512-0pfFzegeDWJHJIAmTLRP2DwHjdF5s7jo9tuztdQxAhINCdvS+3nGINqPd00AphqJR/0LhANUS6/+7SCb98YOfA==}
     engines: {node: '>=10'}
 
-  yaml@2.9.0:
-    resolution: {integrity: sha512-2AvhNX3mb8zd6Zy7INTtSpl1F15HW6Wnqj0srWlkKLcpYl/gMIMJiyuGq2KeI2YFxUPjdlB+3Lc10seMLtL4cA==}
-    engines: {node: '>= 14.6'}
-    hasBin: true
-
   yaml@2.9.1:
     resolution: {integrity: sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==}
     engines: {node: '>= 14.6'}
@@ -3403,7 +3398,7 @@ snapshots:
   '@changesets/parse@1.0.0':
     dependencies:
       '@changesets/types': 7.0.0
-      yaml: 2.9.0
+      yaml: 2.9.1
 
   '@changesets/pre@3.0.0':
     dependencies:
@@ -3782,7 +3777,7 @@ snapshots:
     dependencies:
       jju: 1.4.0
       tinyglobby: 0.2.17
-      yaml: 2.9.0
+      yaml: 2.9.1
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
@@ -3983,22 +3978,22 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.62.4':
     optional: true
 
-  '@shiplane/changesets@0.6.0-nightly.20(shiplane@0.6.0-nightly.20)':
+  '@shiplane/changesets@0.6.0-nightly.21(shiplane@0.6.0-nightly.21)':
     dependencies:
       '@changesets/config': 4.1.0
-      shiplane: 0.6.0-nightly.20
+      shiplane: 0.6.0-nightly.21
 
-  '@shiplane/git@0.6.0-nightly.20(shiplane@0.6.0-nightly.20)':
+  '@shiplane/git@0.6.0-nightly.21(shiplane@0.6.0-nightly.21)':
     dependencies:
-      shiplane: 0.6.0-nightly.20
+      shiplane: 0.6.0-nightly.21
 
-  '@shiplane/github@0.6.0-nightly.20(shiplane@0.6.0-nightly.20)':
+  '@shiplane/github@0.6.0-nightly.21(shiplane@0.6.0-nightly.21)':
     dependencies:
-      shiplane: 0.6.0-nightly.20
+      shiplane: 0.6.0-nightly.21
 
-  '@shiplane/npm@0.6.0-nightly.20(shiplane@0.6.0-nightly.20)':
+  '@shiplane/npm@0.6.0-nightly.21(shiplane@0.6.0-nightly.21)':
     dependencies:
-      shiplane: 0.6.0-nightly.20
+      shiplane: 0.6.0-nightly.21
 
   '@simple-libs/child-process-utils@2.0.0':
     dependencies:
@@ -6320,7 +6315,7 @@ snapshots:
 
   shell-quote@1.10.0: {}
 
-  shiplane@0.6.0-nightly.20:
+  shiplane@0.6.0-nightly.21:
     dependencies:
       '@clack/prompts': 1.9.0
       jiti: 2.7.0
@@ -6686,7 +6681,7 @@ snapshots:
       vfile-message: 4.0.3
       vfile-reporter: 8.1.1
       vfile-statistics: 3.0.0
-      yaml: 2.9.0
+      yaml: 2.9.1
     transitivePeerDependencies:
       - bluebird
       - supports-color
@@ -6953,8 +6948,6 @@ snapshots:
       strip-ansi: 7.2.0
 
   y18n@5.0.8: {}
-
-  yaml@2.9.0: {}
 
   yaml@2.9.1: {}
 
