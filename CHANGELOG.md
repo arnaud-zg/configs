@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.2
+
+### Patch Changes
+
+- Shiplane 0.6.0-nightly.21, release comments and watch.
+
 ## 0.4.1
 
 ### Patch Changes
