@@ -182,9 +182,10 @@ so it has to make sense as a changelog line. When the PR has something to releas
 | `fix(tsconfig): widen include` | patch                             |
 | `feat!: drop Node 20`          | major (minor while below `1.0.0`) |
 
-Each `feat` or `fix` title becomes one line in `CHANGELOG.md`. Any commit since the last version
-releases the package, so with only `chore` or `docs` commits pending, `pnpm release` still offers a
-patch: skip it until a `feat` or `fix` lands.
+Each `feat` or `fix` title becomes one line in `CHANGELOG.md` and the GitHub release, linking its PR
+and thanking its author (`@changesets/changelog-github`). Any commit since the last version releases
+the package, so with only `chore` or `docs` commits pending, `pnpm release` still offers a patch:
+skip it until a `feat` or `fix` lands.
 
 ### 2. Release
 
@@ -201,8 +202,10 @@ pnpm release
 | Merged, not yet published | Tags `v<version>`, creates the GitHub release, dispatches `ship.yml`             |
 
 `.github/workflows/ship.yml` builds and publishes to npm with provenance through npm trusted
-publishing, so no npm token is stored anywhere. Every step is safe to repeat: fix whatever stopped
-it and run `pnpm release` again.
+publishing, so no npm token is stored anywhere. `pnpm release` follows that run until it ends
+(`watch: true`). Once it ships, every PR in the version, and each issue it relates to, gets a
+comment saying which version it shipped in (`releaseComments()`). Every step is safe to repeat: fix
+whatever stopped it and run `pnpm release` again.
 
 Before releasing, `pnpm shiplane status` shows where the package stands and `pnpm shiplane doctor`
 checks the config, the sign-ins and the `ship.yml` pin. `pnpm shiplane --dry-run` prints every
