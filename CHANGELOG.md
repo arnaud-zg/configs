@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.1
+
+### Patch Changes
+
+- Releases go through shiplane, versioned from commits.
+
 ## 0.4.0
 
 ### Minor Changes
