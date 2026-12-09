@@ -27,17 +27,17 @@ importers:
         specifier: ^4.3.1
         version: 4.7.1(prettier@3.9.6)
       '@shiplane/changesets':
-        specifier: 0.6.0-nightly.21
-        version: 0.6.0-nightly.21(shiplane@0.6.0-nightly.21)
+        specifier: 0.6.0-rc.6
+        version: 0.6.0-rc.6(shiplane@0.6.0-rc.6)
       '@shiplane/git':
-        specifier: 0.6.0-nightly.21
-        version: 0.6.0-nightly.21(shiplane@0.6.0-nightly.21)
+        specifier: 0.6.0-rc.6
+        version: 0.6.0-rc.6(shiplane@0.6.0-rc.6)
       '@shiplane/github':
-        specifier: 0.6.0-nightly.21
-        version: 0.6.0-nightly.21(shiplane@0.6.0-nightly.21)
+        specifier: 0.6.0-rc.6
+        version: 0.6.0-rc.6(shiplane@0.6.0-rc.6)
       '@shiplane/npm':
-        specifier: 0.6.0-nightly.21
-        version: 0.6.0-nightly.21(shiplane@0.6.0-nightly.21)
+        specifier: 0.6.0-rc.6
+        version: 0.6.0-rc.6(shiplane@0.6.0-rc.6)
       '@types/eslint-plugin-jsx-a11y':
         specifier: ^6.10.1
         version: 6.10.1(jiti@2.7.0)
@@ -81,8 +81,8 @@ importers:
         specifier: ^7.0.1
         version: 7.0.1
       shiplane:
-        specifier: 0.6.0-nightly.21
-        version: 0.6.0-nightly.21
+        specifier: 0.6.0-rc.6
+        version: 0.6.0-rc.6
       tsdown:
         specifier: ^0.21.10
         version: 0.21.10(typescript@6.0.3)
@@ -896,25 +896,25 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@shiplane/changesets@0.6.0-nightly.21':
-    resolution: {integrity: sha512-noiNlwDmdR2t/1na5qj7Ce0kkoV/wd+EEzSVC9zjBjoxgQwWex59uO2+4ANO/L17rmM1qAbRwzKXEZ45E5JlTQ==}
+  '@shiplane/changesets@0.6.0-rc.6':
+    resolution: {integrity: sha512-3yn+MbPFuSr8/EXZyfeDmi98z5h/5qqNqAltrpKeLotVoFJzIzFBbmRoaSlTUWgcdehwadThrA4zQugFxK6NhA==}
     peerDependencies:
-      shiplane: 0.6.0-nightly.21
+      shiplane: 0.6.0-rc.6
 
-  '@shiplane/git@0.6.0-nightly.21':
-    resolution: {integrity: sha512-kIEuvR9m+bsmQVC9CTzgpK4EmkFkKTTR6JeM+vPizYoaHrNzHK+Ph9LdVREiFkWYMICCWvgXhE2zatmgFZYkBA==}
+  '@shiplane/git@0.6.0-rc.6':
+    resolution: {integrity: sha512-d1lHm4foDdg3TfsogP7aIjw/XBCmRZFKOgmYM/nkMDXHYgdSfSvBBPPVJY4otIt6ouChoC+j1zob+c0k67yYGg==}
     peerDependencies:
-      shiplane: 0.6.0-nightly.21
+      shiplane: 0.6.0-rc.6
 
-  '@shiplane/github@0.6.0-nightly.21':
-    resolution: {integrity: sha512-zxYkezoNeCz1t1ugzAbaqU/65RSXhrsKdPnVuDpTBa+g80FWmkaZrE3WUlBaTpSVHC0ME82sVQQvYYIQcvlhNA==}
+  '@shiplane/github@0.6.0-rc.6':
+    resolution: {integrity: sha512-WqdtvWWoEfxJ+ME3EcBkELErOWrHOlDhqljC75TnRfLNF2Yb8Bg61EXldV4mkysh7XvEVGvYLCCY88R3cSy6aQ==}
     peerDependencies:
-      shiplane: 0.6.0-nightly.21
+      shiplane: 0.6.0-rc.6
 
-  '@shiplane/npm@0.6.0-nightly.21':
-    resolution: {integrity: sha512-NujeGbASF1GRJr6BwI8kk0Icoxh640QgzHElJrwtFUsW18Yfd/zCvCsv8kOIy2sPCPEdHAZXdGH5govN1CAVbA==}
+  '@shiplane/npm@0.6.0-rc.6':
+    resolution: {integrity: sha512-rCuqusSwhIG47HqC5PaSYFGHFKQo4GFMrKqinOOtK239GEhhSjlF/kE4kFwAfOoSlnxn1pFh5iV8leWDdT3+Lg==}
     peerDependencies:
-      shiplane: 0.6.0-nightly.21
+      shiplane: 0.6.0-rc.6
 
   '@simple-libs/child-process-utils@2.0.0':
     resolution: {integrity: sha512-dvNoRKLijXnD0XoJAz94pbNuB5GQgDr55UhpSPhffDkTT0Cmcqh9jSCOtwfT2d4H6MI9E7c4SgtMuJXZ6F3c6A==}
@@ -2707,8 +2707,8 @@ packages:
     resolution: {integrity: sha512-w1aiOKwKuRgtwAReIIj89puqg+I7GvX4IbLrvmhXbzQsj1+Zwi4VO3+fa6ZF91TWSjIxoEkKnMeHcLEODK5ZXA==}
     engines: {node: '>= 0.4'}
 
-  shiplane@0.6.0-nightly.21:
-    resolution: {integrity: sha512-giTKfk5rIOPUiQ5sHtOK7WIXqM9svnRnZjhHM1cCNjS5fvNOZ5h0F4VlZoEBwezJHcuZfcHBzpF8GsjVWcHIvg==}
+  shiplane@0.6.0-rc.6:
+    resolution: {integrity: sha512-GIYo5H7d/y5tmkosQX6wkUgaJlUg1ivg4q2H0USRCmLE47doEIqUi6p95ynEICjPbvlyCD0bGsDJe66Uoz9Xqw==}
     hasBin: true
 
   side-channel-list@1.0.1:
@@ -3978,22 +3978,22 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.62.4':
     optional: true
 
-  '@shiplane/changesets@0.6.0-nightly.21(shiplane@0.6.0-nightly.21)':
+  '@shiplane/changesets@0.6.0-rc.6(shiplane@0.6.0-rc.6)':
     dependencies:
       '@changesets/config': 4.1.0
-      shiplane: 0.6.0-nightly.21
+      shiplane: 0.6.0-rc.6
 
-  '@shiplane/git@0.6.0-nightly.21(shiplane@0.6.0-nightly.21)':
+  '@shiplane/git@0.6.0-rc.6(shiplane@0.6.0-rc.6)':
     dependencies:
-      shiplane: 0.6.0-nightly.21
+      shiplane: 0.6.0-rc.6
 
-  '@shiplane/github@0.6.0-nightly.21(shiplane@0.6.0-nightly.21)':
+  '@shiplane/github@0.6.0-rc.6(shiplane@0.6.0-rc.6)':
     dependencies:
-      shiplane: 0.6.0-nightly.21
+      shiplane: 0.6.0-rc.6
 
-  '@shiplane/npm@0.6.0-nightly.21(shiplane@0.6.0-nightly.21)':
+  '@shiplane/npm@0.6.0-rc.6(shiplane@0.6.0-rc.6)':
     dependencies:
-      shiplane: 0.6.0-nightly.21
+      shiplane: 0.6.0-rc.6
 
   '@simple-libs/child-process-utils@2.0.0':
     dependencies:
@@ -6315,7 +6315,7 @@ snapshots:
 
   shell-quote@1.10.0: {}
 
-  shiplane@0.6.0-nightly.21:
+  shiplane@0.6.0-rc.6:
     dependencies:
       '@clack/prompts': 1.9.0
       jiti: 2.7.0
