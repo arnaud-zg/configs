@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.4.3
+
+### Fixes
+
+- [#67](https://github.com/arnaud-zg/configs/pull/67)
+  [`0233780`](https://github.com/arnaud-zg/configs/commit/02337808c1b15426599c9e9f66331a65ceb43a9b)
+  Thanks [@arnaud-zg](https://github.com/arnaud-zg)! - Ship with shiplane 0.6.0-rc.24.
+
 ## 0.4.2
 
 ### Patch Changes
