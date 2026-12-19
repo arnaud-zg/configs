@@ -236,14 +236,30 @@ publishing, so no npm token is stored anywhere. `pnpm release` follows that run 
 comment saying which version it shipped in (`releaseComments()`). Every step is safe to repeat: fix
 whatever stopped it and run `pnpm release` again.
 
-Before releasing, `pnpm shiplane status` shows where the package stands and `pnpm shiplane doctor`
-checks the config, the sign-ins and the `ship.yml` pin. `pnpm shiplane --dry-run` prints every
-command and runs none. It needs `gh auth login`.
+Before releasing, pick the command by what you need. They need `gh auth login`:
+
+| To…                                           | Run                       | Writes                                            |
+| --------------------------------------------- | ------------------------- | ------------------------------------------------- |
+| see where the package stands                  | `pnpm shiplane status`    | nothing                                           |
+| check the config, sign-ins and `ship.yml` pin | `pnpm shiplane doctor`    | each fix you accept, and ended GitHub deployments |
+| see every command a release would run         | `pnpm shiplane --dry-run` | nothing                                           |
+
+When `status` says GitHub still shows a deployment in progress that ended, run `doctor` to record
+it.
 
 The config is `shiplane.config.ts` at the root, with `shiplane.unit.yml` naming the root package a
 `published-package`. `commitsVersioning()` turns the commits into changesets for the release PR,
 which is why `.changeset/config.json` and `@changesets/cli` stay. `tag: "single"` keeps the existing
 `v<version>` tags.
+
+### Update shiplane
+
+1. Set `shiplane` and every `@shiplane/*` package in `package.json` to the same exact version: each
+   plugin accepts only the `shiplane` it was released with.
+2. Run `pnpm install`, then `pnpm typecheck` to check `shiplane.config.ts` against the new version.
+3. Run `pnpm shiplane doctor` and accept the new `ship.yml` pin, so CI ships with the version you
+   installed.
+4. Run `pnpm shiplane status` to confirm it still reads the release path.
 
 ## Use these configs across a repository
 
