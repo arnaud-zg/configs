@@ -1,8 +1,8 @@
 # @arnaud-zg/configs
 
-Shareable dev-tooling configs (ESLint, Prettier, tsconfig, tsdown, Lefthook, remark, and commitlint)
-bundled as a single package with subpath exports. Install what you need; every peer dependency is
-optional.
+Shareable dev-tooling configs (ESLint, Prettier, tsconfig, tsdown, Lefthook, remark, commitlint, and
+maturity-score) bundled as a single package with subpath exports. Install what you need; every peer
+dependency is optional.
 
 I built this to stop copy-pasting the same ESLint/Prettier/tsconfig/Lefthook setup into every one of
 my projects.
@@ -54,15 +54,16 @@ Don't install anything, from me or anyone else, that you haven't verified yourse
 
 ## 🧰 What's inside
 
-| Subpath                              | What it is                                       |
-| ------------------------------------ | ------------------------------------------------ |
-| `@arnaud-zg/configs/eslint`          | ESLint 9 flat config (+ `/react` variant)        |
-| `@arnaud-zg/configs/prettier`        | Prettier config with import sorting              |
-| `@arnaud-zg/configs/tsconfig/*.json` | 11 tsconfig variants to extend                   |
-| `@arnaud-zg/configs/tsdown`          | Shared tsdown build defaults                     |
-| `@arnaud-zg/configs/lefthook/*`      | Shared Lefthook base (commit-msg via commitlint) |
-| `@arnaud-zg/configs/remark`          | remark-lint recommended preset                   |
-| `@arnaud-zg/configs/commitlint`      | Conventional Commits, mandatory scope            |
+| Subpath                                     | What it is                                       |
+| ------------------------------------------- | ------------------------------------------------ |
+| `@arnaud-zg/configs/eslint`                 | ESLint 9 flat config (+ `/react` variant)        |
+| `@arnaud-zg/configs/prettier`               | Prettier config with import sorting              |
+| `@arnaud-zg/configs/tsconfig/*.json`        | 11 tsconfig variants to extend                   |
+| `@arnaud-zg/configs/tsdown`                 | Shared tsdown build defaults                     |
+| `@arnaud-zg/configs/lefthook/*`             | Shared Lefthook base (commit-msg via commitlint) |
+| `@arnaud-zg/configs/remark`                 | remark-lint recommended preset                   |
+| `@arnaud-zg/configs/commitlint`             | Conventional Commits, mandatory scope            |
+| `@arnaud-zg/configs/maturity-score/library` | Levels that score how ready a library is         |
 
 ## 🤖 Claude Code plugins and Agent Skills
 

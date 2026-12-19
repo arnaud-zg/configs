@@ -44,9 +44,9 @@ the packed tarball through its real `node_modules` resolution rather than a rela
 ## Why `tsdown.config.ts` in this repo passes `exports: false`
 
 `tsdown`'s shared config auto-generates `package.json`'s `exports` map from `entry` by default,
-convenient for a library with one entry point. This package hand-maintains its own 17-entry
-`exports` map, so its self-build overrides that default off. This isn't hypothetical: it happened
-once and collapsed the real map down to one entry before being caught.
+convenient for a library with one entry point. This package hand-maintains its own `exports` map, so
+its self-build overrides that default off. This isn't hypothetical: it happened once and collapsed
+the real map down to one entry before being caught.
 
 ## The `${configDir}` limitation
 
@@ -76,6 +76,21 @@ plugin tests in the package's test run, and a `files` list that had to exclude h
 They now live in [arnaud-zg/skills](https://github.com/arnaud-zg/skills), which consumes this
 package like any other project. That is the better test of it anyway: every config here is used from
 `node_modules` by a real repository, not from a relative path.
+
+## Why the maturity levels are data, not code
+
+One set of rules must score every library the same way, whichever repository asks. A copy of the
+levels in each repository drifts, so they live here once.
+
+They are written in JSON, with no function in it, in the shape a `shiplane.yml` gives its adapters:
+a name, or `use` with `with`. maturity-score only reads a JavaScript or TypeScript config today. If
+it learns YAML as shiplane did, this file is already valid YAML and can be read as it is. Until
+then, a short function, `levelsFrom`, turns the names into quests. The cost is that JSON holds no
+comments, so the reason for each threshold is in the
+[Reference](./reference.md#maturity-game-for-libraries).
+
+Another kind of project, such as articles, gets its own game: one JSON file and one export beside
+`library`.
 
 ## Why commitlint instead of a hand-rolled script
 
@@ -160,10 +175,10 @@ it.
 ## Why `resolve-installed-package.mjs` has a performance regression test
 
 It runs on every consumer's tool startup (`eslint`, `prettier`, `tsdown`, `remark`, `commitlint`),
-not just in CI, so it must stay cheap. Measured cost for this repo's own 19 peers: 4-5ms. The
+not just in CI, so it must stay cheap. Measured cost for this repo's own 23 peers: about 8ms. The
 correctness tests only assert _that_ a version resolves, not how fast, so a future change swapping
 the `require()`/`readFileSync` fallback for something categorically slower (a spawned process, a
-network call) wouldn't be caught without a dedicated test. 50ms (~10x measured cost) is tight enough
+network call) wouldn't be caught without a dedicated test. 50ms (~6x measured cost) is tight enough
 to catch that, loose enough not to flake on a slow CI runner.
 
 ### Why there's a second guard for a huge, deeply-nested monorepo

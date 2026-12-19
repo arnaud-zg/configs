@@ -19,4 +19,10 @@ export const peerNamesBySubpath = {
     "remark-gfm",
   ],
   "./commitlint": ["@commitlint/cli", "@commitlint/config-conventional"],
+  "./maturity-score/library": [
+    "maturity-score",
+    "@maturity-score/changesets",
+    "@maturity-score/github",
+    "@maturity-score/npm",
+  ],
 };
