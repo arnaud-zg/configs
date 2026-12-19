@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0
+
+### Features
+
+- Share the levels that score a library
+
+  pr: [#71](https://github.com/arnaud-zg/configs/issues/71)
+
 ## 0.4.3
 
 ### Fixes
