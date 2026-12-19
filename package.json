@@ -1,7 +1,7 @@
 {
   "name": "@arnaud-zg/configs",
   "version": "0.4.3",
-  "description": "Shareable dev-tooling configs: ESLint, Prettier, tsconfig, tsdown, Lefthook, remark, and commitlint.",
+  "description": "Shareable dev-tooling configs: ESLint, Prettier, tsconfig, tsdown, Lefthook, remark, commitlint, and maturity-score.",
   "keywords": [
     "eslint-config",
     "prettier-config",
@@ -10,6 +10,7 @@
     "lefthook",
     "remark-lint",
     "commitlint",
+    "maturity-score",
     "monorepo",
     "shareable-config"
   ],
@@ -46,7 +47,8 @@
     "./lefthook/lefthook.yml": "./lefthook/lefthook.yml",
     "./remark": "./remark/index.mjs",
     "./remark/docs": "./remark/docs.mjs",
-    "./commitlint": "./commitlint/index.mjs"
+    "./commitlint": "./commitlint/index.mjs",
+    "./maturity-score/library": "./maturity-score/library.mjs"
   },
   "files": [
     "dist",
@@ -58,6 +60,7 @@
     "lefthook",
     "remark",
     "commitlint",
+    "maturity-score",
     "docs",
     "LICENSE",
     "!**/*.test.ts"
@@ -84,6 +87,9 @@
     "@commitlint/config-conventional": "^21.2.0",
     "@eslint/js": "^9.39.4",
     "@ianvs/prettier-plugin-sort-imports": "^4.3.1",
+    "@maturity-score/changesets": "^0.6.0",
+    "@maturity-score/github": "^0.6.0",
+    "@maturity-score/npm": "^0.6.0",
     "@shiplane/changesets": "0.6.0-rc.24",
     "@shiplane/git": "0.6.0-rc.24",
     "@shiplane/github": "0.6.0-rc.24",
@@ -96,6 +102,7 @@
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^5.2.0",
     "lefthook": "^2.1.6",
+    "maturity-score": "^0.6.0",
     "prettier": "^3.8.3",
     "prettier-plugin-packagejson": "^3.0.2",
     "remark-cli": "^12.0.1",
@@ -114,12 +121,16 @@
     "@commitlint/config-conventional": "^21.2.0",
     "@eslint/js": "^9.39.4",
     "@ianvs/prettier-plugin-sort-imports": "^4.3.1",
+    "@maturity-score/changesets": "^0.6.0",
+    "@maturity-score/github": "^0.6.0",
+    "@maturity-score/npm": "^0.6.0",
     "eslint": "^9.39.4",
     "eslint-config-prettier": "^10.1.8",
     "eslint-plugin-jsx-a11y": "^6.10.2",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^5.2.0",
     "lefthook": "^2.1.6",
+    "maturity-score": "^0.6.0",
     "prettier": "^3.8.3",
     "prettier-plugin-packagejson": "^3.0.2",
     "remark-cli": "^12.0.1",
@@ -143,6 +154,15 @@
     "@ianvs/prettier-plugin-sort-imports": {
       "optional": true
     },
+    "@maturity-score/changesets": {
+      "optional": true
+    },
+    "@maturity-score/github": {
+      "optional": true
+    },
+    "@maturity-score/npm": {
+      "optional": true
+    },
     "eslint": {
       "optional": true
     },
@@ -159,6 +179,9 @@
       "optional": true
     },
     "lefthook": {
+      "optional": true
+    },
+    "maturity-score": {
       "optional": true
     },
     "prettier": {

@@ -152,6 +152,35 @@ Claude Code plugin repositories need it for exactly that reason: `SKILL.md` and 
 with YAML frontmatter that the base config misreads as an indented list.
 [arnaud-zg/skills](https://github.com/arnaud-zg/skills) uses it.
 
+## Score libraries with the maturity game
+
+[maturity-score](https://www.npmjs.com/package/maturity-score) shows how far each library is from
+being ready to adopt. The levels come from here, so every repository scores by the same rules.
+
+```sh
+pnpm add -D maturity-score @maturity-score/changesets @maturity-score/git @maturity-score/github \
+  @maturity-score/npm
+```
+
+```js
+// maturity-score.config.mjs
+import { libraryLevels } from "@arnaud-zg/configs/maturity-score/library";
+import { git } from "@maturity-score/git";
+import { badgeSvg, defineGame, leaderboard, workspacePackages } from "maturity-score";
+
+export default defineGame({
+  subjects: workspacePackages(),
+  levels: libraryLevels,
+  outputs: [badgeSvg(), leaderboard()],
+  versionControl: git(),
+});
+```
+
+`versionControl` is needed: two quests read the release tags, and two ask GitHub about the remote.
+Your repository keeps what is its own, such as the packages to score. To change a level, a quest or
+a threshold, edit [`maturity-score/library.json`](../maturity-score/library.json) here and release.
+What each quest asks: [Reference](./reference.md#maturity-game-for-libraries).
+
 ## Run this repo's own tests
 
 For people working on `@arnaud-zg/configs` itself:

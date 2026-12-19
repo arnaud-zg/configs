@@ -1,0 +1,36 @@
+[
+  { "name": "Experimental", "icon": "🧪" },
+  {
+    "name": "Ready to adopt",
+    "icon": "🟢",
+    "hint": "then: release 1.0.0",
+    "quests": {
+      "No surprise breaks": {
+        "use": "changelog",
+        "with": { "outFor": 3, "months": 3, "minReleases": 1 }
+      },
+      "No open serious bug": {
+        "use": "github-issues",
+        "with": { "labels": ["bug", "priority: high"], "months": 1 }
+      },
+      "Works from the README": "works-from-readme",
+      "Says where it runs": "says-where-it-runs"
+    }
+  },
+  {
+    "name": "Battle-tested",
+    "icon": "🛡️",
+    "quests": {
+      "1.0 released": { "use": "version", "with": { "atLeast": "1.0.0" } },
+      "Kept its promise": {
+        "use": "changelog",
+        "with": { "outFor": 6, "months": 6, "minReleases": 1 }
+      },
+      "Used every day": { "use": "npm-daily-downloads", "with": { "perDay": 20, "days": 30 } },
+      "Used by other repos": {
+        "use": "public-dependents",
+        "with": { "min": 2, "excludedOwners": ["arnaud-zg", "airmelon-studio"] }
+      }
+    }
+  }
+]

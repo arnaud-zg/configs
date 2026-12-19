@@ -3,6 +3,7 @@ import { describe, expect, test } from "vitest";
 import commitlintConfig from "./commitlint/index.mjs";
 import eslintBase from "./eslint/base.mjs";
 import eslintReact from "./eslint/react.mjs";
+import { libraryLevels } from "./maturity-score/library.mjs";
 import prettierConfig from "./prettier/index.js";
 import remarkDocs from "./remark/docs.mjs";
 import remarkBase from "./remark/index.mjs";
@@ -20,6 +21,7 @@ describe("this repo's own devDependencies satisfy every subpath's declared peers
     ["commitlint/index.mjs", commitlintConfig],
     ["remark/index.mjs", remarkBase],
     ["remark/docs.mjs", remarkDocs],
+    ["maturity-score/library.mjs", libraryLevels],
     ["tsdown/base.ts's defineLibraryConfig", defineLibraryConfig],
   ])("%s imported cleanly against this repo's own devDependencies", (_label, value) => {
     expect(value).toBeDefined();

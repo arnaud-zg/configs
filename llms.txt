@@ -1,6 +1,7 @@
 # @arnaud-zg/configs
 
-> Shareable dev-tooling configs (ESLint, Prettier, tsconfig, tsdown, Lefthook, remark, commitlint)
+> Shareable dev-tooling configs (ESLint, Prettier, tsconfig, tsdown, Lefthook, remark, commitlint,
+> maturity-score)
 > published to npm as @arnaud-zg/configs. The Claude Code plugins and Agent Skills that used to live
 > here, including the hexagonal-skill-builder linter, moved to arnaud-zg/skills.
 
