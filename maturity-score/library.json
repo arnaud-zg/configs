@@ -10,11 +10,11 @@
         "with": { "outFor": 3, "months": 3, "minReleases": 1 }
       },
       "No open serious bug": {
-        "use": "github-issues",
+        "use": "githubIssues",
         "with": { "labels": ["bug", "priority: high"], "months": 1 }
       },
-      "Works from the README": "works-from-readme",
-      "Says where it runs": "says-where-it-runs"
+      "Works from the README": "worksFromReadme",
+      "Says where it runs": "saysWhereItRuns"
     }
   },
   {
@@ -26,9 +26,9 @@
         "use": "changelog",
         "with": { "outFor": 6, "months": 6, "minReleases": 1 }
       },
-      "Used every day": { "use": "npm-daily-downloads", "with": { "perDay": 20, "days": 30 } },
+      "Used every day": { "use": "npmDailyDownloads", "with": { "perDay": 20, "days": 30 } },
       "Used by other repos": {
-        "use": "public-dependents",
+        "use": "publicDependents",
         "with": { "min": 2, "excludedOwners": ["arnaud-zg", "airmelon-studio"] }
       }
     }

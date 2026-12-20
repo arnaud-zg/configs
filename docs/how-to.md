@@ -164,22 +164,26 @@ pnpm add -D maturity-score @maturity-score/changesets @maturity-score/git @matur
 
 ```js
 // maturity-score.config.mjs
-import { libraryLevels } from "@arnaud-zg/configs/maturity-score/library";
+import library from "@arnaud-zg/configs/maturity-score/library.json" with { type: "json" };
+import * as changesets from "@maturity-score/changesets";
 import { git } from "@maturity-score/git";
-import { badgeSvg, defineGame, leaderboard, workspacePackages } from "maturity-score";
+import * as github from "@maturity-score/github";
+import * as npm from "@maturity-score/npm";
+import { badgeSvg, defineGame, leaderboard, levelsFrom, workspacePackages } from "maturity-score";
 
 export default defineGame({
   subjects: workspacePackages(),
-  levels: libraryLevels,
+  levels: levelsFrom(library, { ...changesets, ...github, ...npm }),
   outputs: [badgeSvg(), leaderboard()],
   versionControl: git(),
 });
 ```
 
-`versionControl` is needed: two quests read the release tags, and two ask GitHub about the remote.
-Your repository keeps what is its own, such as the packages to score. To change a level, a quest or
-a threshold, edit [`maturity-score/library.json`](../maturity-score/library.json) here and release.
-What each quest asks: [Reference](./reference.md#maturity-game-for-libraries).
+`levelsFrom` needs a maturity-score release after `0.6.0`. `versionControl` is needed: two quests
+read the release tags, and two ask GitHub about the remote. Your repository keeps what is its own,
+such as the packages to score. To change a level, a quest or a threshold, edit
+[`maturity-score/library.json`](../maturity-score/library.json) here and release. What each quest
+asks: [Reference](./reference.md#maturity-game-for-libraries).
 
 ## Run this repo's own tests
 
