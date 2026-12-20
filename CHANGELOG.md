@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.6.0
+
+### Features
+
+- Configs holds only the library levels, as JSON
+
+  pr: [#74](https://github.com/arnaud-zg/configs/issues/74)
+
 ## 0.5.0
 
 ### Features
