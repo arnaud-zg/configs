@@ -82,15 +82,13 @@ package like any other project. That is the better test of it anyway: every conf
 One set of rules must score every library the same way, whichever repository asks. A copy of the
 levels in each repository drifts, so they live here once.
 
-They are written in JSON, with no function in it, in the shape a `shiplane.yml` gives its adapters:
-a name, or `use` with `with`. maturity-score only reads a JavaScript or TypeScript config today. If
-it learns YAML as shiplane did, this file is already valid YAML and can be read as it is. Until
-then, a short function, `levelsFrom`, turns the names into quests. The cost is that JSON holds no
-comments, so the reason for each threshold is in the
+This package holds only that JSON file: what your libraries must prove, and the thresholds. The code
+that reads it, and the code of each quest, live in maturity-score. So a new maturity-score version
+never waits for this package, and a threshold changes without touching any code. The cost is that
+JSON holds no comments, so the reason for each threshold is in the
 [Reference](./reference.md#maturity-game-for-libraries).
 
-Another kind of project, such as articles, gets its own game: one JSON file and one export beside
-`library`.
+Another kind of project gets its own game: one more JSON file beside `library.json`.
 
 ## Why commitlint instead of a hand-rolled script
 

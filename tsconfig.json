@@ -19,7 +19,6 @@
     "internal/peer-requirement.value-object.mjs",
     "internal/resolve-installed-package.mjs",
     "internal/subpath-peer-registry.mjs",
-    "maturity-score/*.mjs",
     "prettier/index.js",
     "remark/index.mjs",
     "tsdown/base.ts"

@@ -26,15 +26,6 @@ importers:
       '@ianvs/prettier-plugin-sort-imports':
         specifier: ^4.3.1
         version: 4.7.1(prettier@3.9.6)
-      '@maturity-score/changesets':
-        specifier: ^0.6.0
-        version: 0.6.0(maturity-score@0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
-      '@maturity-score/github':
-        specifier: ^0.6.0
-        version: 0.6.0(maturity-score@0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
-      '@maturity-score/npm':
-        specifier: ^0.6.0
-        version: 0.6.0(maturity-score@0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
       '@shiplane/changesets':
         specifier: 0.6.0-rc.33
         version: 0.6.0-rc.33(shiplane@0.6.0-rc.33(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
@@ -71,9 +62,6 @@ importers:
       lefthook:
         specifier: ^2.1.6
         version: 2.1.10
-      maturity-score:
-        specifier: ^0.6.0
-        version: 0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))
       prettier:
         specifier: ^3.8.3
         version: 3.9.6
@@ -640,25 +628,10 @@ packages:
     resolution: {integrity: sha512-6QEf6yqFbETdwGITKq57aYoPfX/3K8XFNwsAlx0C1M7o8cb79sv1M3w+tWuWvIcSbNqrLF7OD7YpZMVVz335hQ==}
     engines: {node: '>=20.0.0'}
 
-  '@maturity-score/changesets@0.6.0':
-    resolution: {integrity: sha512-WQkjLXaPUnzTMJLSreIKbunxTWXaOEMF+fvwiHbOTmnK6cCKSo4e9YhaQy3zF3lqLHl2jJBgztwfQPOAsg7Wdg==}
-    peerDependencies:
-      maturity-score: 0.6.0
-
   '@maturity-score/git@0.5.0':
     resolution: {integrity: sha512-+vXf4XneiMamlG+mWJ9pBKWW5DVEsIG/ykOdRfstc7gLq9Em6OoTUIjfKxIDWalLpPfMer43oWbkZFl4JKOnsA==}
     peerDependencies:
       maturity-score: 0.5.0
-
-  '@maturity-score/github@0.6.0':
-    resolution: {integrity: sha512-IcIFHJgVIzD028ziAoov2/1Chvb+tv7n4Q9wbZUDKylK3YENaoFaeyuj++OWSvMURb39YX8tCC5BOBbuCahE3g==}
-    peerDependencies:
-      maturity-score: 0.6.0
-
-  '@maturity-score/npm@0.6.0':
-    resolution: {integrity: sha512-zqSeZIc/LEZMcAe+vHN0crrhTK5KAOzd9rO+5jI0op5j9r/O1PcfjhUp1EkJUy2TkiXdAYyyl+toyYqja2CVcw==}
-    peerDependencies:
-      maturity-score: 0.6.0
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     resolution: {integrity: sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==}
@@ -2179,15 +2152,6 @@ packages:
 
   maturity-score@0.5.0:
     resolution: {integrity: sha512-0bafKVyDDrz6N2sGF7yLZVkNpOMQbuJxNWff9ukBS91uAtj0X4ZDOCmlRGJNs6JdUkk0bb8hJw6PvZSX0LiidA==}
-    hasBin: true
-    peerDependencies:
-      vitest: '*'
-    peerDependenciesMeta:
-      vitest:
-        optional: true
-
-  maturity-score@0.6.0:
-    resolution: {integrity: sha512-K08UodZR04F8j0RqqrgVmz5pdg6UU0qHfgIrGarqg4ygsBD3QGP2KgzOSg1W7yJ2/dC3cQgFTvycT3QvGhOuhQ==}
     hasBin: true
     peerDependencies:
       vitest: '*'
@@ -3829,21 +3793,9 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@maturity-score/changesets@0.6.0(maturity-score@0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))':
-    dependencies:
-      maturity-score: 0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))
-
   '@maturity-score/git@0.5.0(maturity-score@0.5.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))':
     dependencies:
       maturity-score: 0.5.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))
-
-  '@maturity-score/github@0.6.0(maturity-score@0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))':
-    dependencies:
-      maturity-score: 0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))
-
-  '@maturity-score/npm@0.6.0(maturity-score@0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))':
-    dependencies:
-      maturity-score: 0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
@@ -5415,13 +5367,6 @@ snapshots:
   math-intrinsics@1.1.0: {}
 
   maturity-score@0.5.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)):
-    dependencies:
-      yaml: 2.9.1
-      zod: 4.6.7
-    optionalDependencies:
-      vitest: 3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)
-
-  maturity-score@0.6.0(vitest@3.2.7(@types/debug@4.1.13)(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       yaml: 2.9.1
       zod: 4.6.7
