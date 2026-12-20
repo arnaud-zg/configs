@@ -1,6 +1,6 @@
 {
   "name": "@arnaud-zg/configs",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Shareable dev-tooling configs: ESLint, Prettier, tsconfig, tsdown, Lefthook, remark, commitlint, and maturity-score.",
   "keywords": [
     "eslint-config",
