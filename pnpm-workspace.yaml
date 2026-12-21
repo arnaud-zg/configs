@@ -1,5 +1,9 @@
 packages:
   - "."
 
+allowBuilds:
+  esbuild: true
+  lefthook: true
+
 # A hijacked release is usually caught within hours: wait a day (in minutes) before installing one.
 minimumReleaseAge: 1440
