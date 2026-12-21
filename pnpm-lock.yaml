@@ -27,17 +27,17 @@ importers:
         specifier: ^4.3.1
         version: 4.7.1(prettier@3.9.6)
       '@shiplane/changesets':
-        specifier: 0.6.0-rc.33
-        version: 0.6.0-rc.33(shiplane@0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))
+        specifier: 0.6.0-rc.36
+        version: 0.6.0-rc.36(shiplane@0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))
       '@shiplane/git':
-        specifier: 0.6.0-rc.33
-        version: 0.6.0-rc.33(shiplane@0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))
+        specifier: 0.6.0-rc.36
+        version: 0.6.0-rc.36(shiplane@0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))
       '@shiplane/github':
-        specifier: 0.6.0-rc.33
-        version: 0.6.0-rc.33(shiplane@0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))
+        specifier: 0.6.0-rc.36
+        version: 0.6.0-rc.36(shiplane@0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))
       '@shiplane/npm':
-        specifier: 0.6.0-rc.33
-        version: 0.6.0-rc.33(shiplane@0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))
+        specifier: 0.6.0-rc.36
+        version: 0.6.0-rc.36(shiplane@0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))
       '@types/eslint-plugin-jsx-a11y':
         specifier: ^6.10.1
         version: 6.10.1(jiti@2.7.0)
@@ -81,8 +81,8 @@ importers:
         specifier: ^7.0.1
         version: 7.0.1
       shiplane:
-        specifier: 0.6.0-rc.33
-        version: 0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
+        specifier: 0.6.0-rc.36
+        version: 0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
       tsdown:
         specifier: ^0.21.10
         version: 0.21.10(typescript@6.0.3)
@@ -631,10 +631,10 @@ packages:
     resolution: {integrity: sha512-6QEf6yqFbETdwGITKq57aYoPfX/3K8XFNwsAlx0C1M7o8cb79sv1M3w+tWuWvIcSbNqrLF7OD7YpZMVVz335hQ==}
     engines: {node: '>=20.0.0'}
 
-  '@maturity-score/git@0.5.0':
-    resolution: {integrity: sha512-+vXf4XneiMamlG+mWJ9pBKWW5DVEsIG/ykOdRfstc7gLq9Em6OoTUIjfKxIDWalLpPfMer43oWbkZFl4JKOnsA==}
+  '@maturity-score/git@0.7.1':
+    resolution: {integrity: sha512-c8B+kwQ8PlzgNKEoqjv2MfBeQlycYMBa7PgNdUBliqy/SI4p7EVmQ26sNlU5HgsPEliCjeo5PZtzGck1foUHJw==}
     peerDependencies:
-      maturity-score: 0.5.0
+      maturity-score: ^0.7.1
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     resolution: {integrity: sha512-oTXEIha4SsuXdTA4Iyskj0kpdx2yVXdhd75c2v3xGrHFfVMsbhTPZU/nMPL4sWKo4pBHm3aucLaqGlF696dTyQ==}
@@ -904,25 +904,25 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@shiplane/changesets@0.6.0-rc.33':
-    resolution: {integrity: sha512-RyMYBqYl1frGP8SQW0SegqJInVWwwdFJkMDzOOvwOQzlJN/tLgCEvgTbMN43t33FH5fBlNZn4wnI365PiprqUQ==}
+  '@shiplane/changesets@0.6.0-rc.36':
+    resolution: {integrity: sha512-vD0eoIl5grbVPNEV62kBHzgOtRhYWJmHklEv14mzuL1lwpkQQYA5W6NJ8lFV7Y+zsbNgiH8nf+IvWxL6zTSjag==}
     peerDependencies:
-      shiplane: 0.6.0-rc.33
+      shiplane: ^0.6.0-rc.36
 
-  '@shiplane/git@0.6.0-rc.33':
-    resolution: {integrity: sha512-5bvq+jenoMVjgBFVH621wH8Ud5EiLYLSzfSeMWIhOLSJOJB92FDLGtg5yxhon1rR/hwIjb/Mj7jdRRXtiyEQYA==}
+  '@shiplane/git@0.6.0-rc.36':
+    resolution: {integrity: sha512-pNiEPsNFugU8zqNhrQtZdMdEDP/Xcv8pprIwqVl3g0bMtMMfwWcuBrGPwQr46VvzNYWUdWFqBoZYoKcd3pAqXQ==}
     peerDependencies:
-      shiplane: 0.6.0-rc.33
+      shiplane: ^0.6.0-rc.36
 
-  '@shiplane/github@0.6.0-rc.33':
-    resolution: {integrity: sha512-d4PtTTyMSt2uN9nyVSGZ4V0fOvvovleqrLEFWQFBO7iWd1DSU917PGqYQSawhR8OYL5l3EpdJR+WwyTlNBSmDw==}
+  '@shiplane/github@0.6.0-rc.36':
+    resolution: {integrity: sha512-XIVbHnXVZ11THocdRxo7aFodM8+iMZaOAF552QQjt6lcYvWMz3hXjwTIu6DjXRLfejQ31mVxAX7VemMQxRWlrA==}
     peerDependencies:
-      shiplane: 0.6.0-rc.33
+      shiplane: ^0.6.0-rc.36
 
-  '@shiplane/npm@0.6.0-rc.33':
-    resolution: {integrity: sha512-D+DUnmeoVn4H5giuHK/AE8uaRsHApZJQi3W7LWBsgDtlnAPgFaFrZvnC0b4Ho1sl/qAlEMgP8WzorpA7/BG6zw==}
+  '@shiplane/npm@0.6.0-rc.36':
+    resolution: {integrity: sha512-grYnQQrnkrQ2RSu541PYp9wCDKnfyaR4sNm7tDfIUMNwuLEIPH03VEua7lyuQ9YlYln1oawxNiAhV+dloF+Njg==}
     peerDependencies:
-      shiplane: 0.6.0-rc.33
+      shiplane: ^0.6.0-rc.36
 
   '@simple-libs/child-process-utils@2.0.0':
     resolution: {integrity: sha512-dvNoRKLijXnD0XoJAz94pbNuB5GQgDr55UhpSPhffDkTT0Cmcqh9jSCOtwfT2d4H6MI9E7c4SgtMuJXZ6F3c6A==}
@@ -1052,7 +1052,7 @@ packages:
     resolution: {integrity: sha512-UGc97wUIy0Ji2+9GxzHEJiOhiwkaukgE7VYcUNnjpX3sWnwQ8XogmNXX4WyOukxYgKb8Nh2XFa7KId0ZjpmVhQ==}
     peerDependencies:
       msw: ^2.4.9 || ^3.0.0
-      vite: 7.3.8
+      vite: ^6.0.0 || ^7.0.0 || ^8.0.0
     peerDependenciesMeta:
       msw:
         optional: true
@@ -2120,8 +2120,8 @@ packages:
     resolution: {integrity: sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g==}
     engines: {node: '>= 0.4'}
 
-  maturity-score@0.5.0:
-    resolution: {integrity: sha512-0bafKVyDDrz6N2sGF7yLZVkNpOMQbuJxNWff9ukBS91uAtj0X4ZDOCmlRGJNs6JdUkk0bb8hJw6PvZSX0LiidA==}
+  maturity-score@0.7.1:
+    resolution: {integrity: sha512-BBCQN+b1vR+xraPzfEUPtmf1KyUvs/6UeAWJGsQbappjpOrlj51XtlhaMV1VPj9e1EGsf2mNffAXRSpvemK1Jw==}
     hasBin: true
     peerDependencies:
       vitest: '*'
@@ -2691,8 +2691,8 @@ packages:
     resolution: {integrity: sha512-PcByqNyT/38F2kDNi006HAMRJaULuBzq/FOsw3qdZvX/GA9W/jamDaRskgHjubHiftXK5sIFxLNkvrXUwcof6Q==}
     engines: {node: '>= 0.4'}
 
-  shiplane@0.6.0-rc.33:
-    resolution: {integrity: sha512-ar8YWk1W/0APfeVWLCGGMRWF6L8Fk2VCBOOYir7zEfk7OkJKVWUqcvhQwBKT6IY2L+F5GoJq13tc2/95EY09hw==}
+  shiplane@0.6.0-rc.36:
+    resolution: {integrity: sha512-YwAlGF/Il+5/Ga+TCNFySVwftV7zxp6ocUrbxNBheTdIyK4t94aY23L99HuFC03JhFJWL8D7MkWZkdD6U6k3oA==}
     hasBin: true
 
   side-channel-list@1.0.1:
@@ -3079,7 +3079,7 @@ packages:
       '@vitest/ui': 5.1.2
       happy-dom: '*'
       jsdom: '*'
-      vite: 7.3.8
+      vite: ^6.4.0 || ^7.0.0 || ^8.0.0
     peerDependenciesMeta:
       '@edge-runtime/vm':
         optional: true
@@ -3750,9 +3750,9 @@ snapshots:
       tinyglobby: 0.2.17
       yaml: 2.9.1
 
-  '@maturity-score/git@0.5.0(maturity-score@0.5.0(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))':
+  '@maturity-score/git@0.7.1(maturity-score@0.7.1(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))':
     dependencies:
-      maturity-score: 0.5.0(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
+      maturity-score: 0.7.1(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
 
   '@napi-rs/lzma-linux-x64-gnu@1.5.1':
     optional: true
@@ -3953,22 +3953,22 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.62.4':
     optional: true
 
-  '@shiplane/changesets@0.6.0-rc.33(shiplane@0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))':
+  '@shiplane/changesets@0.6.0-rc.36(shiplane@0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))':
     dependencies:
       '@changesets/config': 4.1.0
-      shiplane: 0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
+      shiplane: 0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
 
-  '@shiplane/git@0.6.0-rc.33(shiplane@0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))':
+  '@shiplane/git@0.6.0-rc.36(shiplane@0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))':
     dependencies:
-      shiplane: 0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
+      shiplane: 0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
 
-  '@shiplane/github@0.6.0-rc.33(shiplane@0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))':
+  '@shiplane/github@0.6.0-rc.36(shiplane@0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))':
     dependencies:
-      shiplane: 0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
+      shiplane: 0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
 
-  '@shiplane/npm@0.6.0-rc.33(shiplane@0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))':
+  '@shiplane/npm@0.6.0-rc.36(shiplane@0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))':
     dependencies:
-      shiplane: 0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
+      shiplane: 0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
 
   '@simple-libs/child-process-utils@2.0.0':
     dependencies:
@@ -5280,7 +5280,7 @@ snapshots:
 
   math-intrinsics@1.1.0: {}
 
-  maturity-score@0.5.0(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))):
+  maturity-score@0.7.1(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))):
     dependencies:
       yaml: 2.9.1
       zod: 4.6.7
@@ -6254,12 +6254,12 @@ snapshots:
 
   shell-quote@1.12.0: {}
 
-  shiplane@0.6.0-rc.33(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))):
+  shiplane@0.6.0-rc.36(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))):
     dependencies:
       '@clack/prompts': 1.9.0
-      '@maturity-score/git': 0.5.0(maturity-score@0.5.0(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))
+      '@maturity-score/git': 0.7.1(maturity-score@0.7.1(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1))))
       jiti: 2.7.0
-      maturity-score: 0.5.0(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
+      maturity-score: 0.7.1(vitest@5.1.2(@types/node@22.20.1)(vite@7.3.8(@types/node@22.20.1)(jiti@2.7.0)(yaml@2.9.1)))
       ora: 10.0.0
       yaml: 2.9.1
       zod: 4.6.7
