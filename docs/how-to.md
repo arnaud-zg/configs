@@ -200,7 +200,7 @@ pnpm typecheck && pnpm lint && pnpm lint:md && pnpm format:check && pnpm test
 You never write a changeset, nor edit a version, a changelog or a tag by hand.
 
 ```sh
-pnpm release     # opens the release PR; once merged, run it again to tag and publish
+pnpm release     # opens and merges the release PR, then tags and publishes
 ```
 
 ### 1. Title the PR
@@ -228,11 +228,11 @@ pnpm release
 
 `pnpm release` runs `shiplane`, which takes the next step each time you run it:
 
-| State                     | What it does                                                                     |
-| ------------------------- | -------------------------------------------------------------------------------- |
-| Commits since the version | Opens the release PR: bumps `package.json`, writes `CHANGELOG.md`                |
-| Release PR open           | Waits for you to squash merge it; `main` is protected, so versions land via a PR |
-| Merged, not yet published | Tags `v<version>`, creates the GitHub release, dispatches `ship.yml`             |
+| State                     | What it does                                                           |
+| ------------------------- | ---------------------------------------------------------------------- |
+| Commits since the version | Opens the release PR: bumps `package.json`, writes `CHANGELOG.md`      |
+| Release PR open           | Squash merges it with no review (`autoRelease`), once GitHub allows it |
+| Merged, not yet published | Tags `v<version>`, creates the GitHub release, dispatches `ship.yml`   |
 
 `.github/workflows/ship.yml` builds and publishes to npm with provenance through npm trusted
 publishing, so no npm token is stored anywhere. `pnpm release` follows that run until it ends
