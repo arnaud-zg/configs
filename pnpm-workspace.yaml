@@ -7,3 +7,14 @@ allowBuilds:
 
 # A hijacked release is usually caught within hours: wait a day (in minutes) before installing one.
 minimumReleaseAge: 1440
+
+# An exception goes away at the next install that no longer needs it.
+minimumReleaseAgeExcludePrune: true
+
+# Our own release, taken on its first day: these exact versions only.
+minimumReleaseAgeExclude:
+  - "@shiplane/changesets@0.6.0-rc.47"
+  - "@shiplane/git@0.6.0-rc.47"
+  - "@shiplane/github@0.6.0-rc.47"
+  - "@shiplane/npm@0.6.0-rc.47"
+  - shiplane@0.6.0-rc.48
