@@ -17,4 +17,4 @@ minimumReleaseAgeExclude:
   - "@shiplane/git@0.6.0-rc.47"
   - "@shiplane/github@0.6.0-rc.47"
   - "@shiplane/npm@0.6.0-rc.47"
-  - shiplane@0.6.0-rc.48
+  - shiplane@0.6.0-rc.49
